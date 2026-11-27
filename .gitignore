@@ -23,6 +23,10 @@ LOCAL_EXPORT_RECEIPT.json
 *_BUILDING/
 *.zip
 *.log
+
+# Standalone notebook run artifacts stay local
+retail_notebook_runs/
+**/retail_notebook_runs/
 # Editors / OS
 .vscode/
 .DS_Store
