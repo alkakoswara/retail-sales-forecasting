@@ -6,7 +6,7 @@ A portfolio project that compares seven-day retail sales forecasts with simple b
 
 The `demo/` folder is ready to deploy. It contains a historical results viewer and a form that runs a saved XGBoost model on a new input. The model is a fixed snapshot with a training cutoff of **30 November 2011**. It is not a model trained on current business data.
 
-The standalone end-to-end notebook and Docker environment are **not included yet**. This repository does not currently reproduce model training from raw data. They will be added separately; the demo is not a substitute for them.
+The standalone [Colab notebook](notebooks/Retail_Sales_Forecasting_Colab_v2.ipynb) now trains and evaluates from the linked raw dataset without companion project modules. See [notebook instructions and recorded-run limits](notebooks/README.md). Docker is not included yet. The existing demo and its frozen model/results remain unchanged; notebook outputs are from a separate later run.
 
 ## What the model predicts
 
@@ -34,6 +34,9 @@ The evaluation used periodic refitting. The interactive form uses one fixed mode
 retail-sales-forecasting/
 ├── README.md
 ├── .gitignore
+├── notebooks/
+│   ├── Retail_Sales_Forecasting_Colab_v2.ipynb
+│   └── README.md
 └── demo/
     ├── app.py
     ├── cloud_data.py
@@ -65,7 +68,7 @@ The demo has four tabs: new forecast, evaluation summary, historical predictions
 
 Select this repository, branch `main`, main file `demo/app.py`, and Python3.13 in Advanced settings. Dependencies are in `demo/requirements.txt`. The app resolves its assets relative to its own file, so it does not depend on a Windows folder or a raw dataset download at startup.
 
-No live URL is listed yet: this release has been tested locally on Linux, but hosting still needs to be completed and checked.
+The demo is also available at https://retail-sales-forecasting-gyegqnbbpvxkctykyfklkj.streamlit.app/ . The notebook does not update this deployed app.
 
 ## Data source and license
 
@@ -74,7 +77,7 @@ Chen, D. (2012). *Online Retail II* [Dataset]. UCI Machine Learning Repository.
 
 The dataset is licensed under [CC BY4.0](https://creativecommons.org/licenses/by/4.0/legalcode). Changes include transaction filtering, cohort selection, daily aggregation, analytical-zero/missing-source rules, and temporal evaluation. See [attribution and changes](demo/ATTRIBUTION.md).
 
-The raw workbook is not distributed in this repository. It can be obtained from the UCI dataset page. Raw placement and from-zero reproduction instructions will accompany the future notebook, rather than implying that the demo alone can train a model.
+The raw workbook is not distributed in this repository. It can be obtained from the UCI dataset page. Raw placement and from-zero reproduction instructions are in [notebooks/README.md](notebooks/README.md). The demo alone does not train a model.
 
 ## Limits
 
