@@ -70,6 +70,8 @@ Select this repository, branch `main`, main file `demo/app.py`, and Python3.13 i
 
 The demo is also available at https://retail-sales-forecasting-gyegqnbbpvxkctykyfklkj.streamlit.app/ . The notebook does not update this deployed app.
 
+Note: the app may need a few seconds to wake up. If you see a sleep screen, click "Yes, get this app back up!"
+
 ## Data source and license
 
 Chen, D. (2012). *Online Retail II* [Dataset]. UCI Machine Learning Repository.
